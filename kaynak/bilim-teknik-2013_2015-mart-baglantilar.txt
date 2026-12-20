@@ -1,0 +1,104 @@
+# TÜBİTAK Bilim ve Teknik, Mart 2013 (sayı 544), Mart 2014 (sayı 556), Mart 2015 (sayı 568)
+# Kaynak: https://services.tubitak.gov.tr/edergi/ (açık e-arşiv). Metinler telifli; buraya kopyalanmadı.
+# yıl-ay	sayfa	gövde kelimesi	başlık(lar)	bağlantı
+2013-03	4	971	Behçet Hastalığı Genetik Risklerinde Yeni Bulgular / Bilim Kafeleri Yeni Öğrenme Kapıları Açıyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=4&yil=2013&ay=3&yaziid=34436
+2013-03	6	1101	Biyonik Göz Protezine ABD'den Onay / Yapay Malzemeleri Müzikle Değerlendirmek	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=6&yil=2013&ay=3&yaziid=34438
+2013-03	8	1080	Serin Kal, Uzun Yaşa! / Bilim İnsanları Altıncı Hissi Geliştirdi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=8&yil=2013&ay=3&yaziid=34441
+2013-03	10	491	Şeker Hastalığında Yeni Umut: Yapay Pankreas	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=10&yil=2013&ay=3&yaziid=34444
+2013-03	11	406	Genetik, Kelebek ve Japonya Üçgeninde Bir Akademisyen / Yaralarımızı Kalsiyum İyileştiriyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=11&yil=2013&ay=3&yaziid=34446
+2013-03	12	696	Kolay Resim Yapma Sanatı: Paper 53 / Kendi iCihaz kalemini yap!	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=12&yil=2013&ay=3&yaziid=34447
+2013-03	16	2361	İnternetin Kilit Oyuncuları	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=16&yil=2013&ay=3&yaziid=34454
+2013-03	22	1777	Yeni Mikrosoft Office Kurulduğu Bilgisayara Nikahı Basacak / Bu Yılda Google Bilim Fuarı'na Davetlisiniz	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=22&yil=2013&ay=3&yaziid=34455
+2013-03	26	2337	Moleküler Farmasötik Çiftliklerde İlaç ve Aşı Üretiliyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=26&yil=2013&ay=3&yaziid=34463
+2013-03	32	3585	Bir Üniversite Hocasının Otuz Yılın Sonundaki Gözlemleri	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=32&yil=2013&ay=3&yaziid=34464
+2013-03	40	346	Küf Mantarının Gizli Kalmış "Özel Hayatı"	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=40&yil=2013&ay=3&yaziid=34465
+2013-03	42	1468	Daha Sağlıklı Bir Yaşam İçin Tam Tahıllar	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=42&yil=2013&ay=3&yaziid=34466
+2013-03	48	892	Kök Hücreler Ölümden Sonra Bile Hayat Kurtarmaya Devam Ediyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=48&yil=2013&ay=3&yaziid=34467
+2013-03	50	2010	Anadolu'yu Doğuran Deniz Tetis'in İzlerini Sürmek "Yol Hikayeleri"	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=50&yil=2013&ay=3&yaziid=34468
+2013-03	58	417	Bardak parçalayan, köprü yıkan: Rezonans	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=58&yil=2013&ay=3&yaziid=34469
+2013-03	60	2166	Gençliğe Giden Yol Ondan Geçiyor Kolajen	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=60&yil=2013&ay=3&yaziid=34470
+2013-03	66	883	Çiğdemi Nasıl Bilirsiniz?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=66&yil=2013&ay=3&yaziid=34472
+2013-03	70	738	Üç Boyutlu Tarih	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=70&yil=2013&ay=3&yaziid=34473
+2013-03	73	659	Türkiye Bitkileri Listesi / Türkiye'de Ekmek İsrafı Araştırması	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=73&yil=2013&ay=3&yaziid=34474
+2013-03	74	562	Zodyak Işığı / PanSTARRS Kuyrukluyıldızı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=74&yil=2013&ay=3&yaziid=34476
+2013-03	76	980	Gıda Işınlama	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=76&yil=2013&ay=3&yaziid=34478
+2013-03	80	1355	Fobi, Agorafobi, Özgül Fobiler, Sosyal Fobi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=80&yil=2013&ay=3&yaziid=34479
+2013-03	82	818	Endemik Tavas Kurbağası	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=82&yil=2013&ay=3&yaziid=34480
+2013-03	90	2648	Batı'da Bilim Geleneğinin Doğuşu ve Oxford Çevresi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=90&yil=2013&ay=3&yaziid=34484
+2013-03	96	447	TÜBİTAK Bilim ve Teknik Dergisine Gönderilen Yazı ve Görsellerin Sahip Olması Gereken Özellikler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=46&sayi=544&sayfa=96&yil=2013&ay=3&yaziid=34486
+2014-03	4	277	Camlar Ekrana Dönüşüyor / Bitkileri Öldüren Canlılar Çeşitliliği Koruyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=4&yil=2014&ay=3&yaziid=35912
+2014-03	5	529	Güneş Gözeleri Değişiyor mu? / Hızla Değişen Dünyada Sığ Göller	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=5&yil=2014&ay=3&yaziid=35914
+2014-03	6	440	Siber Dünyanın Yeni Baş Belası: Maske! / Magnezyum Diborür Bazlı Yeni Nesil Bir Süperiletken	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=6&yil=2014&ay=3&yaziid=35916
+2014-03	7	293	Biyolojik Sıvılarda Yüzebilen Biyo-botlar Üretildi / Araçlarda Dışarıdan Alınan Havayı Çok Daha İyi Süzen Filtreler Geliştirildi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=7&yil=2014&ay=3&yaziid=35918
+2014-03	8	297	Airbus, A-380 Üretiminde İnsansı Robot Kullanmaya Başladı / Karbon Nanotüp Soğutucular	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=8&yil=2014&ay=3&yaziid=35919
+2014-03	9	418	Moleküler Biyoloji ve Genetik Kış Okulu / CERN Kullanıcıları Danışma Kurulu?nda Türk Temsilci / Yeni Bir Umut Işığı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=9&yil=2014&ay=3&yaziid=35923
+2014-03	10	317	Hezarfen Savunma Sanayii Günleri / Suudi Arabistan'da İlk Kez Dinozor Kalıntılarına Rastlandı / ODTÜ Robot Günleri	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=10&yil=2014&ay=3&yaziid=35926
+2014-03	11	272	Ucuz, Verimli Güneş Gözeleri / İstanbul Teknik Üniversitesi Robot Olimpiyatları	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=11&yil=2014&ay=3&yaziid=35928
+2014-03	12	71	Minyatür Uydular	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=12&yil=2014&ay=3&yaziid=35929
+2014-03	14	478	Telefonun Yarısını Satın Al, Yarısını Kendin Yap / Çocuklar Akıllı Telefonu Koluna Takacak	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=14&yil=2014&ay=3&yaziid=35930
+2014-03	15	358	Facebook Anıları Blu-ray Disklerde Saklanacak / Yoksa Tarayıcınız Sizi Aldatıyor mu?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=15&yil=2014&ay=3&yaziid=35933
+2014-03	16	364	Çizgi Tagem Eğitimleri Yeniden Yayında / Helikopterin Sesi Konumunu Ele Verdi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=16&yil=2014&ay=3&yaziid=35934
+2014-03	17	408	Okuyucusuyla Etkileşim Kuran Kitaplar Geliyor / Galaksiler Arası Savaşta 330 bin Dolar Yok Oldu	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=17&yil=2014&ay=3&yaziid=35937
+2014-03	19	154	Akıllı Telefon Uygulamaları Fonlayan Bir Platform / Bağış yoluyla fonlama - Sadece ABD, Kanada ve İngiltere Merkezli Projelere / Melek Yatırımcılarla Projeleri Buluşturan Bir Platform	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=19&yil=2014&ay=3&yaziid=35939
+2014-03	20	99	Profesyonel Tanıtım ve Pazarlama Desteği / Mucitler ve Tasarımcılar İçin Anahtar Teslimi Çözümler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=20&yil=2014&ay=3&yaziid=35943
+2014-03	21	72	Bağış Yoluyla Fonlama - Herkese Açık / Amatör Sıradan Yatırımcı ile Uzman Melek Yatırımcıyı Buluşturan Platform	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=21&yil=2014&ay=3&yaziid=35945
+2014-03	22	1701	Düşüncenin Şekli Olabilir Mi?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=22&yil=2014&ay=3&yaziid=35946
+2014-03	28	635	Yenilebilir Böcekler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=28&yil=2014&ay=3&yaziid=35947
+2014-03	30	1426	Nasıl Bir Dünya'da Yaşamak İstersiniz?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=30&yil=2014&ay=3&yaziid=35948
+2014-03	36	668	İçtiğimiz Suda Ne Olma(ma)lı?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=36&yil=2014&ay=3&yaziid=35949
+2014-03	38	1592	Hayata Yönelen Büyük Bir Tehdit Olarak Kuraklık	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=38&yil=2014&ay=3&yaziid=35950
+2014-03	43	453	Ayrıntılar - Su	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=43&yil=2014&ay=3&yaziid=35951
+2014-03	44	778	Azı Karar Çoğu Zarar mı? Bisfenol A	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=44&yil=2014&ay=3&yaziid=35952
+2014-03	47	472	Avrupa Beyin Yılı Nörolojik Hastalıklara Dikkat Çekiyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=47&yil=2014&ay=3&yaziid=35953
+2014-03	48	364	İlk Telefon Görüşmesi 10 Mart 1876	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=48&yil=2014&ay=3&yaziid=35954
+2014-03	50	207	Yosunhayvancıkları	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=50&yil=2014&ay=3&yaziid=35955
+2014-03	52	173	Ketengiller	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=52&yil=2014&ay=3&yaziid=35956
+2014-03	54	2419	Nükleer Enerjinin Geleceği	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=54&yil=2014&ay=3&yaziid=35957
+2014-03	60	401	Yüzyıllardır Çözülemeyen Problem Çözülüyor mu?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=60&yil=2014&ay=3&yaziid=35958
+2014-03	62	1647	Geçmişle Yüzleşmek	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=62&yil=2014&ay=3&yaziid=35959
+2014-03	68	891	Mpemba Etkisi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=68&yil=2014&ay=3&yaziid=35960
+2014-03	72	1647	Ötegezegenler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=72&yil=2014&ay=3&yaziid=35961
+2014-03	78	2510	Merak Ettikleriniz	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=78&yil=2014&ay=3&yaziid=35962
+2014-03	86	211	Nasıl Çalışır?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=86&yil=2014&ay=3&yaziid=35964
+2014-03	88	419	İğne Deliğinden Gelecek	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=88&yil=2014&ay=3&yaziid=35965
+2014-03	90	891	Bilimsel Devrim Yüzyıllarında Biyoloji	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=90&yil=2014&ay=3&yaziid=35966
+2014-03	96	382	Kitap Tanıtımı - Fizik, Eğlence ve Ötesi / Kitap Tanıtımı - Problem Çözümüne Giriş 101	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=47&sayi=556&sayfa=96&yil=2014&ay=3&yaziid=35970
+2015-03	1	325	Kapak - Giriş	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=1&yil=2015&ay=3&yaziid=37389
+2015-03	4	389	Belirsizlik İlkesi ve Madde Dalga İkilemi / Sulak Alanlarımız Hızla Yok Oluyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=4&yil=2015&ay=3&yaziid=37392
+2015-03	5	292	İnsanlar Doğal Süreçlerden 100 Kat Fazla Erozyona Sebep Oluyor / Proteinleri Geri Dönüştürme Yöntemi	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=5&yil=2015&ay=3&yaziid=37394
+2015-03	6	289	YTU Racing Geleceğin Mühendislerini Yetiştiriyor / Üç Boyutlu Yazıcılar İçin Termoplastik	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=6&yil=2015&ay=3&yaziid=37396
+2015-03	7	226	Sera Gazlarını Yakalayan Kapsüller / İnsan Ömrünü Ölçen DNA Saati	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=7&yil=2015&ay=3&yaziid=37398
+2015-03	8	277	Tablet Bilgisayarım Benim İçin Konuşuyor / GE ve İTÜ'den Üniversite-Sanayi İşbirliği	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=8&yil=2015&ay=3&yaziid=37400
+2015-03	9	250	Özel Çocuklar Festivali / Türkiye'nin İlk Özel Adli Bilişim Laboratuvarı Kuruldu	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=9&yil=2015&ay=3&yaziid=37401
+2015-03	10	229	1000 Yıllık Budist Heykelindeki Mumya Tomografiyle Görüntülendi / Penguenler Yedikleri Balıkların Tadını Alamıyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=10&yil=2015&ay=3&yaziid=37403
+2015-03	11	544	Haberler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=11&yil=2015&ay=3&yaziid=37405
+2015-03	12	254	Mobil Uygulama Ekonomisi Hollywood'u Solladı / Tavandan Üstünüze 100 Gigabit Veri Yağacak	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=12&yil=2015&ay=3&yaziid=37406
+2015-03	13	241	Bilgisayarda 32 Yıllık Satranç Rekoru Kırıldı / Google Earth Pro Artık Bedava	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=13&yil=2015&ay=3&yaziid=37408
+2015-03	14	332	Bu Dizüstünde Kontrol Sizde / Noktalı Virgül Yanına Parantez Aleyhinize Delil Olarak Kullanılabilir	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=14&yil=2015&ay=3&yaziid=37411
+2015-03	15	247	Her Derde Deva 300 Çözüm Bir Arada / Sabit Diskinizin Derinlerindeki Sırlarla Tanışın	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=15&yil=2015&ay=3&yaziid=37413
+2015-03	16	157	Doğa Korumacı Uydular	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=16&yil=2015&ay=3&yaziid=37414
+2015-03	18	211	Bilgisayarınızın Kontrolü Artık Basit Bir Parmak Hareketiyle / Bu Sırt Çantası Akıllı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=18&yil=2015&ay=3&yaziid=37416
+2015-03	19	294	Görmedim Duymadım Demeyin / Eero ile Hızlı İnternetin Tadını Çıkarın	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=19&yil=2015&ay=3&yaziid=37417
+2015-03	20	244	Akıllı Akvaryum: İvarium / Şifreleriniz Bileğinizde	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=20&yil=2015&ay=3&yaziid=37420
+2015-03	21	235	Kapture ile Konuşmalarınız Kayıt Altında / Matter And Form'dan 3D Tarayıcı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=21&yil=2015&ay=3&yaziid=37421
+2015-03	22	1296	Çanakkale Muharebeleri Sırasında Cephe'den İstanbul'a Yaralıların Nakli	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=22&yil=2015&ay=3&yaziid=37423
+2015-03	28	879	Bilgisayarların Gözünden	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=28&yil=2015&ay=3&yaziid=37424
+2015-03	32	1266	Biyoyazıcılar Hayat Kurtaracak!	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=32&yil=2015&ay=3&yaziid=37425
+2015-03	38	681	İyi Olacak Hastanın Ayağına Üç Boyutlu Yazıcı Gelir	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=38&yil=2015&ay=3&yaziid=37426
+2015-03	40	480	Uçak Motorları: 3D Teknoloji	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=40&yil=2015&ay=3&yaziid=37427
+2015-03	42	383	Ayrıntılar - Stres	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=42&yil=2015&ay=3&yaziid=37428
+2015-03	44	1902	Merak Ettikleriniz	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=44&yil=2015&ay=3&yaziid=37429
+2015-03	50	102	Türkiye Doğası Fauna	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=50&yil=2015&ay=3&yaziid=37430
+2015-03	52	90	Türkiye Doğası Flora	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=52&yil=2015&ay=3&yaziid=37431
+2015-03	54	645	"Süper Bor"a Giden Yolda Bir TÜBİTAK Desteği	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=54&yil=2015&ay=3&yaziid=37432
+2015-03	56	1396	Atomaltı Dünyanın Doğuşu	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=56&yil=2015&ay=3&yaziid=37433
+2015-03	62	447	Sağlığımızın Sessiz Hırsızı Osteoporoz	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=62&yil=2015&ay=3&yaziid=37434
+2015-03	64	1203	Dünya Kanser Günü'nün Mesajı: "İmkânsız Değil"	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=64&yil=2015&ay=3&yaziid=37435
+2015-03	67	443	Bağırsak Florası Sıtmaya Karşı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=67&yil=2015&ay=3&yaziid=37436
+2015-03	68	994	Dev İstiridyeler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=68&yil=2015&ay=3&yaziid=37437
+2015-03	74	1107	Olumsuz Duygular Belleğimize Hükmediyor	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=74&yil=2015&ay=3&yaziid=37438
+2015-03	78	372	Kokain Beyni Nasıl Etkiler?	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=78&yil=2015&ay=3&yaziid=37439
+2015-03	80	980	Kokain Teşhisinde Yeni Bir Yöntem: Moleküler Baskılanmış Sensörler	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=80&yil=2015&ay=3&yaziid=37440
+2015-03	84	748	Türkiye'de Yeni Bir Buzulun Keşfi: Şahintaşı Buzulu	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=84&yil=2015&ay=3&yaziid=37441
+2015-03	90	255	Nasıl Çalışır? Dawn Uzay Aracı	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=90&yil=2015&ay=3&yaziid=37443
+2015-03	92	597	İğne Deliğinden Gelecek	https://services.tubitak.gov.tr/edergi/yazi.pdf?dergiKodu=4&cilt=48&sayi=568&sayfa=92&yil=2015&ay=3&yaziid=37444

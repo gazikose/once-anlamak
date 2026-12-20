@@ -1,0 +1,7 @@
+.DS_Store
+__pycache__/
+*.pyc
+
+# Telifli derlem metinleri depoya girmesin
+derlem/
+kendi-derlemim/
