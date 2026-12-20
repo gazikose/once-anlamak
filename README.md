@@ -8,6 +8,8 @@ Bir metnin yapay zekâ ile yazıldığı nasıl anlaşılıyor ve öyle okunmaya
 
 Depodaki her şey bu iki cümlenin açılımı. Yazı konuyu ve okuru anlamaktan çıkıyor. Liste ve ölçü ancak bitmiş taslağı okurken işe yarıyor.
 
+Bizim bir günde vardığımız yeri Alper Çağlar'ın Dağ (2012) filminde bir sahne 58 saniyede anlatıyor. "Oğuz, anlamanı istiyorum, ezberlemeni değil" diye başlıyor. [Sahneyi YouTube'da izleyin](https://www.youtube.com/shorts/ed0N8K5B99Q).
+
 Çalışma bir sitenin arama görünürlüğünü kaybetmesinin ardından başladığı için depoda yazının dışına çıkan bir belge de var. [Tedbir zinciri](belgeler/guncelleme-oncesi-tedbir-zinciri.md), bir sitenin Google core update (çekirdek güncelleme) ve spam güncellemelerinden önce kendisinde neye bakabileceğini Google'ın belgelerinden sıralıyor.
 
 ## Ne bulduk
