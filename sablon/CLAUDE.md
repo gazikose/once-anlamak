@@ -47,6 +47,8 @@ Bu dosyanın sonundaki kalıp kaydı geçmiş metinlerde neyin ters gittiğini g
 
 **Uzunluğu düşünce belirlesin.** İstenen uzunluk varsa o. Yoksa metin, söylenecek şey bitince biter. Dolgu cümlesi atılır, ama bir düşünceyi sonuna götürmek için gereken cümle dolgu sayılmaz.
 
+**Web rehberinde cevabı öne al.** Okur sayfaya bir soruyla gelir ve tarar. Girişin ilk iki cümlesi o soruyu cevaplar. Kaynağın sınırı, çekince ve araştırmanın ayrıntısı kendi bölümüne gider, girişe taşınmaz. Okurun zaten bildiğini açıklayan cümle ve aynı karşılaştırmayı ikinci kez yapan cümle atılır. Bir düşünceyi sonuna götürmek paragrafı uzatmak anlamına gelmez.
+
 ## Tür
 
 Tek bir insan üslubu yok ve tür yazardan önce gelir. Aynı özellik bir türde yerinde, öbüründe yabancı durur.
@@ -111,6 +113,7 @@ Dayandığı ölçümler ve örnek olay `once-anlamak` deposunun `belgeler/` kla
 - Samimi görünsün diye eklenen süslü gündelik deyiş.
 - Bir eleştiriyi sınamadan kabul edip metni ona göre yamamak.
 - Giriş paragrafına akışla ilgisi olmayan resmî bir bilgiyi sıkıştırmak.
+- Bilinmeyeni yazacağım diye her paragrafa kaynağın sınırını eklemek. Veli için yazılan giriş bir düzeltme notu gibi okunur.
 
 ### Yapı
 
