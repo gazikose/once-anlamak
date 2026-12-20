@@ -113,7 +113,7 @@ Dayandığı ölçümler ve örnek olay `once-anlamak` deposunun `belgeler/` kla
 - Samimi görünsün diye eklenen süslü gündelik deyiş.
 - Bir eleştiriyi sınamadan kabul edip metni ona göre yamamak.
 - Giriş paragrafına akışla ilgisi olmayan resmî bir bilgiyi sıkıştırmak.
-- Bilinmeyeni yazacağım diye her paragrafa kaynağın sınırını eklemek. Veli için yazılan giriş bir düzeltme notu gibi okunur.
+- Bilinmeyeni yazacağım diye her paragrafa kaynağın sınırını eklemek. Bir soruyla gelen okur için yazılan giriş bir düzeltme notu gibi okunur.
 
 ### Yapı
 
