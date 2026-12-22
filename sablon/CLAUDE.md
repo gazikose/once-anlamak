@@ -31,6 +31,8 @@ Bu dosyanın sonundaki kalıp kaydı geçmiş metinlerde neyin ters gittiğini g
 
 **Düşünceyi sonuna kadar götür.** Bir paragraf bir düşünceyi taşır: iddia, neye dayandığı, nasıl işlediği, neyin bilinmediği. Her cümlesi ayrı bir bilgi verip kapanan paragraf bilgi kartı gibi okunur.
 
+**Okurun diliyle anlat.** Konuya hâkim olmak yetmez, metin hitap ettiği okurun anlayacağı dille yazılır. Kaynağın terimi (algılanan, yordamak, katsayı) okurun diline çevrilir. Sayı okurun işine yarıyorsa kalır, yaramıyorsa bağın yönü ve gücü sözle söylenir. Çevirirken anlamın değişmediğini kaynağa bakarak sına: zayıf bir bağ "doğru orantı" olmaz, bir kez yapılmış ölçüm "yol açıyor" olmaz.
+
 **Okura gösteri yapma.** Kimsenin öne sürmediği bir yanlışı düzeltme, soru sorup kendin cevaplama, paragrafı vurucu bir cümleyle kapatma.
 
 **Bir şey söyle.** Bilinenler bir yöne işaret ediyorsa metin o yönü söyler. Her görüşe eşit yer verip "duruma göre değişir" diye biten metin bir şey söylememiş olur.
