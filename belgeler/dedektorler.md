@@ -1,6 +1,6 @@
 # Dedektörler ve izler
 
-İşin ilk hedefi dedektör skorunu sıfıra indirmekti. Skor daha ilk ölçümde sıfıra yakın çıktı ve bu, hedefin kendisini anlamsız kıldı.
+İşin ilk hedefi dedektör skorunu sıfıra indirmekti. Skor daha ilk ölçümde sıfıra yakın çıktı ve bu, hedefin kendisini anlamsız kıldı. İki gün sonra denenen üçüncü bir araç ise aynı yaklaşımla yazılmış bir metne yüzde seksenin üstünde yapay zekâ dedi. İki sonuç da aşağıda.
 
 ## İki dedektörün verdiği sonuç
 
@@ -18,15 +18,33 @@ Araçlara metinlerin yalnız gövdesi verildi. Başlıklar, tablolar, kaynak lis
 
 Bu iki araç, bu üç Türkçe metinde model çıktısını ayırt etmedi. Sonuç dar, ama skorun işin ölçüsü olarak kullanılamayacağını ve %0'ın bir şey kanıtlamadığını göstermeye yetiyor. Yayındaki metnin okur gözüyle en belirgin kusurları olan 39 noktalı virgül ile 7 "X değil, Y" kuruluşu skora hiç yansımamıştı.
 
+## İki gün sonra denenen üçüncü araç
+
+22 Aralık 2026'da Originality.ai'nin hesap açmadan yapılan ücretsiz taramasıyla (Originality 5.0) üç metin ölçüldü.
+
+| Metin | Yazan | Kelime | Originality 5.0 |
+|---|---|---|---|
+| Bir veli rehberinden tek bölüm, bu deponun şablonuyla yazılmış | Claude | 242 | %88 yapay zekâ |
+| Aynı bölümün okurun diliyle yeniden yazımı | Claude | 298 | %86 yapay zekâ |
+| Bilim ve Teknik, Mart 2015, iki kısa bilim haberi | İki dergi yazarı | 344 | %2 yapay zekâ |
+
+Bu araç üç metinde model yazısını insan yazısından ayırdı. İlk iki metin şablondaki maddelerle yazılmıştı: kaynak kendisinden okunmuş, kalıp kaydındaki kuruluşlar çıkmış, ikinci sürümde terimler okurun diline çevrilmişti. Metin daha doğru ve daha okunur oldu, skor iki puan oynadı. Araç iki metinde de neredeyse her cümleyi, soru biçimindeki başlığı da işaretledi.
+
+Kalıp kaydı bu sonucu açıklamıyor. 2015 metninde "Ancak", "Bu amaçla", "Bu nedenle" ve "önemli ölçüde" geçiyor ve metin %2 çıktı. Bizim iki metinde bunların hiçbiri yoktu. Aracın neye baktığını bilmiyoruz.
+
+Sonucun sınırı dar. Tek bir kontrol metni ve tek bir tür var, yani aracın insan yazısına ne sıklıkla yapay zekâ dediği bu ölçümden çıkmıyor. 2015 metni yıllardır internette duruyor ve aracın eğitim verisinde bulunmuş olabilir. Yeni yazılmış bir insan metni denenmedi.
+
+Bu depodaki yaklaşım metni okur için iyileştiriyor. Bu aracın skorunu değiştirmedi.
+
 ## İşaretlenen cümleler
 
 ZeroGPT üçüncü metinde beş cümleyi işaretledi. Beşi de bir kanun maddesini ya da bir bakanlık duyurusunu aktaran cümlelerdi, biri doğrudan kanun alıntısı içeriyordu. Aracın neden bunları seçtiğini bilmiyoruz. Bu cümleler değiştirilmedi, çünkü resmî metni doğru aktarmak skordan önce geliyor.
 
 ## Denenmeyenler
 
-GPTZero o tarihte Türkçe desteklemiyordu (İngilizce, İspanyolca, Fransızca, Almanca ve Portekizce destekliyordu). Pangram Türkçe desteklediğini söylüyor ama tarama için hesap istiyor. Çalışmanın sahibi adına hesap açılmadı ve araç denenmedi. Originality.ai ücretli, Turnitin yalnız kurumlara açık.
+GPTZero o tarihte Türkçe desteklemiyordu (İngilizce, İspanyolca, Fransızca, Almanca ve Portekizce destekliyordu). Pangram Türkçe desteklediğini söylüyor ama tarama için hesap istiyor. Çalışmanın sahibi adına hesap açılmadı ve araç denenmedi. Turnitin yalnız kurumlara açık. Originality.ai'yi ilk gün ücretli diye denemedik, iki gün sonra ücretsiz taramasıyla denedik ve sonucu yukarıda.
 
-Yani daha iyi olduğu söylenen araçların hiçbiri çalıştırılmadı ve buradaki sonuç onlar için bir şey söylemiyor.
+Yani GPTZero, Pangram ve Turnitin çalıştırılmadı ve buradaki sonuçlar onlar için bir şey söylemiyor.
 
 ## Arama motoru anlar mı
 
@@ -56,7 +74,7 @@ Metnin dışında kalan bir iz de git geçmişinde. Claude Code ile atılan kay�
 
 ## Kasıtlı hata eklemek
 
-Çalışmanın sahibi metne insan hataları bırakılıp bırakılamayacağını da sordu ve bu yapılmadı. Ölçülecek bir kazancı yoktu, çünkü metinler hatasız hâlleriyle zaten %0 çıkıyordu. Yazım hatası okura metnin özensiz olduğunu düşündürüyor. Gerçek insan aynı hatayı tekrar tekrar yapar ve serpiştirilmiş hata bu tutarlılığı taşımaz. Hatanın türü de ortama bağlı. Sohbet mesajında klavye kayması olur ama yayınlanmış bir rehberde olmaz, çünkü insan da yayından önce okuyup düzeltir.
+Çalışmanın sahibi metne insan hataları bırakılıp bırakılamayacağını da sordu ve bu yapılmadı. Ölçülecek bir kazancı yoktu, çünkü metinler hatasız hâlleriyle o iki araçta zaten %0 çıkıyordu. Yazım hatası okura metnin özensiz olduğunu düşündürüyor. Gerçek insan aynı hatayı tekrar tekrar yapar ve serpiştirilmiş hata bu tutarlılığı taşımaz. Hatanın türü de ortama bağlı. Sohbet mesajında klavye kayması olur ama yayınlanmış bir rehberde olmaz, çünkü insan da yayından önce okuyup düzeltir.
 
 Bunun yerine işe yarayan şey, metin bir kişinin adıyla gidecekse o kişinin gerçek alışkanlıklarını, yani cümleye nasıl başladığını, virgülü nereye koyduğunu ve hangi kelimeleri sevdiğini sürdürmek.
 
