@@ -49,6 +49,8 @@ Bu dosyanın sonundaki kalıp kaydı geçmiş metinlerde neyin ters gittiğini g
 
 **Web rehberinde cevabı öne al.** Okur sayfaya bir soruyla gelir ve tarar. Girişin ilk iki cümlesi o soruyu cevaplar. Kaynağın sınırı, çekince ve araştırmanın ayrıntısı kendi bölümüne gider, girişe taşınmaz. Okurun zaten bildiğini açıklayan cümle ve aynı karşılaştırmayı ikinci kez yapan cümle atılır. Bir düşünceyi sonuna götürmek paragrafı uzatmak anlamına gelmez.
 
+**Sınırı bir kez söyle.** Kaynağın sınırı (tek bir ilde yapıldı, bir kez ölçtü, neden sonuç göstermiyor) bölümde bir kez ve kısaca geçer. Aynı sınırı tersinden yineleyen cümle atılır. Bölüm, okurun işine yarayan son bilgiyle biter, çekince paragrafıyla kapanmaz. Okurun taradığı bir listeyi düzyazıya gömme.
+
 ## Tür
 
 Tek bir insan üslubu yok ve tür yazardan önce gelir. Aynı özellik bir türde yerinde, öbüründe yabancı durur.
