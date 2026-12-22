@@ -46,6 +46,16 @@ Bu notların karşılığını, yani işi yapan birinin adıyla söylediği iki 
 
 Notun yerine uydurma bir örnek koydurmayın. Okura gerçek diye sunulan uydurma bir deneyim olur.
 
+## Cümleleri kimin yazdığı
+
+Bir dedektörün baktığı şey metnin üslubundaki birkaç kalıp değil, kelimelerin nasıl seçildiği. Bunu ölçtük. Originality.ai'nin bir sürümü, bu depodaki şablonla yazılmış bir bölüme yapay zekâ, 2015'te bir derginin yazdığı bir metne insan dedi. Şablonun maddeleriyle metni daha doğru ve daha okunur yapmak bu skoru oynatmadı. Kaynağı doğru okumak, kalıpları atmak ve terimi okurun diline çevirmek, kelimeleri seçenin yine model olmasını değiştirmiyor. Sonuç ve sınırları [dedektörler](dedektorler.md) belgesinde.
+
+Bu yüzden metnin bir insanın yazdığı gibi okunması ile bir dedektörden geçmesi aynı şey değil. İlki için buradaki çalışma biçimi yardımcı oluyor. İkincisi için bildiğimiz tek yol, cümleleri bir insanın yazması.
+
+Buna göre iş şöyle bölünebilir. Model konuyu ve kaynağı okur, doğrular, iskeleti kurar ve notların yerini açar. Cümleleri siz, bir editör ya da metni zaten inceleyen kişi yazar. Modelin kurduğu bir iskeletin üstüne yazılan insan cümlelerinin bir dedektörü geçip geçmediğini ölçmedik. Söyleyebildiğimiz, modelin seçmediği kelimelerin istatistiğinin modele ait olmadığı.
+
+Bunun bir maliyeti var. Tek kişi otuz beş rehberi bu yolla yazamaz. Ölçeklenmesi, cümleleri tek elden değil, metni zaten gören kişilere yazdırmakla olur. Modelin boşluğu üslupla ya da uydurma bir örnekle kapatmasına izin vermeyin, o boşluk gerçek malzeme ister.
+
 ## Eleştiriyi editör notu olarak okuyun
 
 Bizde "bunu yapay zekâ mı yazdı" diye sorulan iki model her seferinde evet dedi ve gerekçe buldu. İlk turda bağlaç olmaması, ikinci turda bağlaç olması gerekçe oldu. Hükmü bir yana bırakın, gösterdiği yerlere bakın.
@@ -66,6 +76,6 @@ Düğme, etiket, kart ve başlık düzyazı sayılmaz. Düzyazı için tuttuğum
 
 ## Açık kalanlar
 
-Burada anlatılan çalışma biçiminin okurda fark yarattığını ölçmedik. Dördüncü sürümü yalnız ChatGPT okudu ve metnin nasıl üretildiğini bilerek okudu. Sürüm hiçbir okura ya da dedektöre gösterilmedi, kör karşılaştırma yapılmadı ve daha iyi olduğu söylenen dedektörler denenmedi. Arama sonuçlarına etkisi bilinmiyor, çünkü taslakların hiçbiri yayımlanmadı.
+Burada anlatılan çalışma biçiminin okurda fark yarattığını ölçmedik. Dördüncü sürümü yalnız ChatGPT okudu ve metnin nasıl üretildiğini bilerek okudu. Bu sürüm hiçbir okura ya da dedektöre gösterilmedi ve kör karşılaştırma yapılmadı. Daha iyi olduğu söylenen bir dedektörün başka bir bölüme verdiği sonuç [dedektörler](dedektorler.md) belgesinde. Arama sonuçlarına etkisi bilinmiyor, çünkü taslakların hiçbiri yayımlanmadı.
 
 Bunlardan birini kendi projenizde ölçerseniz sonucu bu depoya kayıt olarak eklemenizi isteriz. En çok merak ettiğimiz, hangisi olduğu söylenmeden verilen paragraflarda bir sohbet modelinin insan yazısını ayırıp ayıramadığı.
